@@ -21,8 +21,7 @@
 
 ### Step 1 — Download
 
-On this page, click the green **`<> Code`** button → **Download ZIP**
-([direct link](https://github.com/redabakr/Arabic-StarDict/archive/refs/heads/main.zip), about 35 MB).
+Download **[Arabic_StarDict.zip](https://github.com/redabakr/Arabic-StarDict/releases/latest/download/Arabic_StarDict.zip)** (about 33 MB) from the [latest release](https://github.com/redabakr/Arabic-StarDict/releases/latest).
 Then unzip it on your computer. Inside you will find one folder per dictionary.
 
 > You don't need all 8. If space is tight, start with `lisan_al_arab` and `qamus_muhit`.
