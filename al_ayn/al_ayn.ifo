@@ -1,0 +1,10 @@
+StarDict's dict ifo file
+version=3.0.0
+bookname=العين – الخليل بن أحمد الفراهيدي
+wordcount=5771
+synwordcount=102142
+idxfilesize=88047
+author=Data: N. Thalji & Z. Thalji (CC BY 4.0)
+description=Kitab al-Ayn. Converted from the dataset “Ten dictionaries for Arabic language” by Nisrean Thalji &amp; Zeyad Thalji, Mendeley Data V3, doi:10.17632/gxr3j4tdk5.3, licensed CC BY 4.0. Changes: reformatted as StarDict, entries keyed by root, derived words added as lookup synonyms.
+date=2026-12-03
+sametypesequence=h
